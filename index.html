@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- general -->
+  <link href="custom.css" rel="stylesheet">
+  <!-- page css -->
+  <link href="homepage.css" rel="stylesheet">
+</head>
+
+<body class="homepage">
+  <!-- nav -->
+  <nav class="navbar bg-primary sticky-top navbar-expand-lg">
+    <div class="container">
+      <div class="row w-100">
+        <div class="col-lg-6 col-6">
+          <a class="navbar-brand" href="#">
+            <!-- logo -->
+            <svg width="233" height="40" viewBox="0 0 233 40" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <g id="logomark">
+                <rect id="var" width="12" height="12" fill="#FEC147" x="26" />
+                <rect id="var_2" width="16" height="16" fill="#F45643" x="38" y="12" />
+                <rect id="var_3" width="12" height="12" fill="#F45643" x="26" y="28" />
+                <rect id="var_4" width="10" height="10" fill="#207AE6" x="16" y="12" />
+                <rect id="var_5" width="8" height="8" fill="#207AE6" x="8" y="22" />
+                <rect id="var_6" width="10" height="10" fill="#42C046" x="6" y="2" />
+                <rect id="var_7" width="6" height="6" fill="#42C046" y="12" />
+              </g>
+              <g id="logotype">
+                <path fill="#121F37"
+                  d="M190.498 10.4573H199.321L207.533 24.6222L215.772 10.4573H224.595V29.0604H220.449V10.6433L209.739 29.0604H205.354L194.617 10.6433V29.0604H190.498V10.4573ZM163.921 21.8317C160.785 21.8317 158.261 19.307 158.261 16.1445C158.261 13.0086 160.785 10.4573 163.921 10.4573H187.972V14.6031H163.921C163.071 14.6031 162.38 15.2941 162.38 16.1445C162.38 17.0215 163.071 17.7125 163.921 17.7125H182.285C185.421 17.7125 187.972 20.2372 187.972 23.3997C187.972 26.5357 185.421 29.0604 182.285 29.0604H158.261V24.9411H182.285C183.136 24.9411 183.827 24.2501 183.827 23.3997C183.827 22.5227 183.136 21.8317 182.285 21.8317H163.921ZM148.857 10.4573C152.843 10.4573 156.086 13.6995 156.086 17.7125C156.086 21.6989 152.843 24.9411 148.857 24.9411H130.254V29.0604H126.135V10.4573H148.857ZM148.83 20.7953C150.558 20.7953 151.94 19.4133 151.94 17.7125C151.94 15.985 150.558 14.6031 148.83 14.6031H130.254V20.7953H148.83ZM103.975 14.6031C101.105 14.6031 98.7927 16.9152 98.7927 19.7588C98.7927 22.629 101.105 24.9411 103.975 24.9411H119.336V21.6989H103.576V17.5796H123.482V29.0604H103.975C98.8192 29.0604 94.6734 24.9145 94.6734 19.7588C94.6734 14.6297 98.8192 10.4573 103.975 10.4573H123.482V14.6031H103.975ZM68 29.0604V10.4573H72.1192V24.9411H92.9281V29.0604H68ZM232.311 9.41768C232.311 10.7529 231.228 11.8354 229.893 11.8354C228.558 11.8354 227.475 10.7529 227.475 9.41768C227.475 8.08243 228.558 7 229.893 7C231.228 7 232.311 8.08243 232.311 9.41768Z" />
+              </g>
+            </svg>
+          </a>
+        </div>
+
+        <div class="col-lg-6 col-6 d-flex justify-content-end">
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="aboutus.html">About Us</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- nav end -->
+
+  <!-- hero banner -->
+  <div class="section1">
+    <div id="HeroBanner" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="7000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#HeroBanner" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#HeroBanner" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#HeroBanner" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://picsum.photos/id/237/1600/900" class="d-block w-100" alt="...">
+
+          <div class="text-wrapper slide1">
+            <h1>Some heading text here</h1>
+            <p>Some word here probably not too long too</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/id/238/1600/900" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="https://picsum.photos/id/239/1600/900" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#HeroBanner" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#HeroBanner" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <!-- hero end -->
+
+  <!-- section template -->
+  <div class="section2">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h2 class="text-center">Section Title</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="card-wrapper d-flex flex-column align-items-center">
+            <div class="icn"><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                  d="M311.6 95C297.5 75.5 274.9 64 250.9 64C209.5 64 176 97.5 176 138.9L176 141.3C176 205.7 258 274.7 298.2 304.6C311.2 314.3 328.7 314.3 341.7 304.6C381.9 274.6 463.9 205.7 463.9 141.3L463.9 138.9C463.9 97.5 430.4 64 389 64C365 64 342.4 75.5 328.3 95L320 106.7L311.6 95zM141.3 405.5L98.7 448L64 448C46.3 448 32 462.3 32 480L32 544C32 561.7 46.3 576 64 576L384.5 576C413.5 576 441.8 566.7 465.2 549.5L591.8 456.2C609.6 443.1 613.4 418.1 600.3 400.3C587.2 382.5 562.2 378.7 544.4 391.8L424.6 480L312 480C298.7 480 288 469.3 288 456C288 442.7 298.7 432 312 432L384 432C401.7 432 416 417.7 416 400C416 382.3 401.7 368 384 368L231.8 368C197.9 368 165.3 381.5 141.3 405.5z" />
+              </svg></div>
+            <h3>Title</h3>
+            <p>Description</p>
+            <a href="" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="card-wrapper d-flex flex-column align-items-center">
+            <div class="icn"><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                  d="M311.6 95C297.5 75.5 274.9 64 250.9 64C209.5 64 176 97.5 176 138.9L176 141.3C176 205.7 258 274.7 298.2 304.6C311.2 314.3 328.7 314.3 341.7 304.6C381.9 274.6 463.9 205.7 463.9 141.3L463.9 138.9C463.9 97.5 430.4 64 389 64C365 64 342.4 75.5 328.3 95L320 106.7L311.6 95zM141.3 405.5L98.7 448L64 448C46.3 448 32 462.3 32 480L32 544C32 561.7 46.3 576 64 576L384.5 576C413.5 576 441.8 566.7 465.2 549.5L591.8 456.2C609.6 443.1 613.4 418.1 600.3 400.3C587.2 382.5 562.2 378.7 544.4 391.8L424.6 480L312 480C298.7 480 288 469.3 288 456C288 442.7 298.7 432 312 432L384 432C401.7 432 416 417.7 416 400C416 382.3 401.7 368 384 368L231.8 368C197.9 368 165.3 381.5 141.3 405.5z" />
+              </svg></div>
+            <h3>Title</h3>
+            <p>Description</p>
+            <a href="" class="btn btn-primary">Learn More</a>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="card-wrapper d-flex flex-column align-items-center">
+            <div class="icn"><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                <path
+                  d="M311.6 95C297.5 75.5 274.9 64 250.9 64C209.5 64 176 97.5 176 138.9L176 141.3C176 205.7 258 274.7 298.2 304.6C311.2 314.3 328.7 314.3 341.7 304.6C381.9 274.6 463.9 205.7 463.9 141.3L463.9 138.9C463.9 97.5 430.4 64 389 64C365 64 342.4 75.5 328.3 95L320 106.7L311.6 95zM141.3 405.5L98.7 448L64 448C46.3 448 32 462.3 32 480L32 544C32 561.7 46.3 576 64 576L384.5 576C413.5 576 441.8 566.7 465.2 549.5L591.8 456.2C609.6 443.1 613.4 418.1 600.3 400.3C587.2 382.5 562.2 378.7 544.4 391.8L424.6 480L312 480C298.7 480 288 469.3 288 456C288 442.7 298.7 432 312 432L384 432C401.7 432 416 417.7 416 400C416 382.3 401.7 368 384 368L231.8 368C197.9 368 165.3 381.5 141.3 405.5z" />
+              </svg></div>
+            <h3>Title</h3>
+            <p>Description</p>
+            <a href="" class="btn btn-primary">Learn More</a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- full width section template -->
+  <div class="section3">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="img-wrapper p-0">
+          <img src="https://picsum.photos/id/242/1600/500" class="w-100">
+
+        </div>
+        <div class="text-wrapper">
+          <h2>Title</h2>
+          <p>Some Content Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec non lectus ullamcorper, mollis
+            felis eget, facilisis orci. Nunc in arcu sollicitudin, imperdiet augue eu,</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- footer -->
+  <div class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-12">
+          <div class="footer-logo">
+            <!-- logo -->
+            <svg width="233" height="40" viewBox="0 0 233 40" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <g id="logomark">
+                <rect id="var" width="12" height="12" fill="#FEC147" x="26" />
+                <rect id="var_2" width="16" height="16" fill="#F45643" x="38" y="12" />
+                <rect id="var_3" width="12" height="12" fill="#F45643" x="26" y="28" />
+                <rect id="var_4" width="10" height="10" fill="#207AE6" x="16" y="12" />
+                <rect id="var_5" width="8" height="8" fill="#207AE6" x="8" y="22" />
+                <rect id="var_6" width="10" height="10" fill="#42C046" x="6" y="2" />
+                <rect id="var_7" width="6" height="6" fill="#42C046" y="12" />
+              </g>
+              <g id="logotype">
+                <path fill="#121F37"
+                  d="M190.498 10.4573H199.321L207.533 24.6222L215.772 10.4573H224.595V29.0604H220.449V10.6433L209.739 29.0604H205.354L194.617 10.6433V29.0604H190.498V10.4573ZM163.921 21.8317C160.785 21.8317 158.261 19.307 158.261 16.1445C158.261 13.0086 160.785 10.4573 163.921 10.4573H187.972V14.6031H163.921C163.071 14.6031 162.38 15.2941 162.38 16.1445C162.38 17.0215 163.071 17.7125 163.921 17.7125H182.285C185.421 17.7125 187.972 20.2372 187.972 23.3997C187.972 26.5357 185.421 29.0604 182.285 29.0604H158.261V24.9411H182.285C183.136 24.9411 183.827 24.2501 183.827 23.3997C183.827 22.5227 183.136 21.8317 182.285 21.8317H163.921ZM148.857 10.4573C152.843 10.4573 156.086 13.6995 156.086 17.7125C156.086 21.6989 152.843 24.9411 148.857 24.9411H130.254V29.0604H126.135V10.4573H148.857ZM148.83 20.7953C150.558 20.7953 151.94 19.4133 151.94 17.7125C151.94 15.985 150.558 14.6031 148.83 14.6031H130.254V20.7953H148.83ZM103.975 14.6031C101.105 14.6031 98.7927 16.9152 98.7927 19.7588C98.7927 22.629 101.105 24.9411 103.975 24.9411H119.336V21.6989H103.576V17.5796H123.482V29.0604H103.975C98.8192 29.0604 94.6734 24.9145 94.6734 19.7588C94.6734 14.6297 98.8192 10.4573 103.975 10.4573H123.482V14.6031H103.975ZM68 29.0604V10.4573H72.1192V24.9411H92.9281V29.0604H68ZM232.311 9.41768C232.311 10.7529 231.228 11.8354 229.893 11.8354C228.558 11.8354 227.475 10.7529 227.475 9.41768C227.475 8.08243 228.558 7 229.893 7C231.228 7 232.311 8.08243 232.311 9.41768Z" />
+              </g>
+            </svg>
+
+          </div>
+        </div>
+        <div class="col-md-4 col-12">
+          <h5 class="footer-title">Footer Title</h5>
+          <ul class="no-dot">
+            <li>Content</li>
+            <li>Content</li>
+            <li>Content</li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-12">
+          <h5 class="footer-title">Footer Title</h5>
+          <ul class="no-dot">
+            <li>Content</li>
+            <li>Content</li>
+            <li>Content</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+  <div class="copyright">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">Copyright &copy; by LGPS</div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
